@@ -20,7 +20,7 @@ jobs:
           path: database
       - uses: actions/checkout@v6
         with:
-          repository: danifunker/DiskDB_MiSTer
+          repository: danifunker/DiskFetch_MiSTer
           path: app
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
@@ -28,8 +28,8 @@ jobs:
           workspaces: app
       - name: Read the wiki
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        run: cargo run --locked --manifest-path app/Cargo.toml -p diskdb-build -- cores database
-      - run: cargo run --locked --manifest-path app/Cargo.toml -p diskdb-build -- db database
+        run: cargo run --locked --manifest-path app/Cargo.toml -p diskfetch-build -- cores database
+      - run: cargo run --locked --manifest-path app/Cargo.toml -p diskfetch-build -- db database
       - name: Publish
         if: github.event_name != 'pull_request'
         working-directory: database

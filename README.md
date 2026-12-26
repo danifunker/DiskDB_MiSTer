@@ -1,6 +1,6 @@
-# DiskDB Database
+# DiskDB
 
-The list of disks that [DiskDB](https://github.com/danifunker/DiskDB_MiSTer) offers on a MiSTer. It holds descriptions and links; the disks themselves are on archive.org.
+The list of disks that [DiskFetch](https://github.com/danifunker/DiskFetch_MiSTer) offers on a MiSTer. It holds descriptions and links; the disks themselves are on archive.org.
 
 | Path | What |
 |---|---|
@@ -34,7 +34,7 @@ The list of disks that [DiskDB](https://github.com/danifunker/DiskDB_MiSTer) off
    When several cores can use the same disk, name a group from `groups.yaml` in place of `cores`, for example `groups: [mac-68k]`. You can use both, for a group plus one more core. Put the file in a folder named after the group.
 
    List the main disk first. `notes:` shows a highlighted line in the menu, and `mirrors:` under a file lists full addresses of identical copies.
-3. Open a pull request. `db.json` is rebuilt for you: sizes and checksums are filled in, and mistakes such as a wrong slot or a file type the core can't open are reported. To check it yourself, with a copy of [DiskDB_MiSTer](https://github.com/danifunker/DiskDB_MiSTer) beside this one, run `cargo run -p diskdb-build -- db` there.
+3. Open a pull request. `db.json` is rebuilt for you: sizes and checksums are filled in, and mistakes such as a wrong slot or a file type the core can't open are reported. To check it yourself, with a copy of [DiskFetch_MiSTer](https://github.com/danifunker/DiskFetch_MiSTer) beside this one, run `cargo run -p diskfetch-build -- db` there.
 
 ### Offering bigger sizes
 
