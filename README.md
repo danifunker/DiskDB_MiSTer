@@ -60,3 +60,7 @@ An NVRAM file belongs to a machine, not to a disk, so:
 ### Cores
 
 If the core has no file in `overlays/` yet, add one with the slots from its `CONF_STR`. `remembered: true` is for slots that start with `SC`.
+
+## License
+
+This list is free software under the GNU General Public License, version 2 or, at your option, any later version. See [LICENSE](LICENSE). That covers the list and its descriptions, not the disks it links to, which belong to their own authors.
