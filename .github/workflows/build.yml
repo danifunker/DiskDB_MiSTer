@@ -1,0 +1,41 @@
+name: Build the database
+# Checks pull requests, rebuilds db.json after a change, and reads the MiSTer wiki weekly.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-${{ github.ref }}
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: database
+      - uses: actions/checkout@v6
+        with:
+          repository: danifunker/DiskDB_MiSTer
+          path: app
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: app
+      - name: Read the wiki
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: cargo run --locked --manifest-path app/Cargo.toml -p diskdb-build -- cores database
+      - run: cargo run --locked --manifest-path app/Cargo.toml -p diskdb-build -- db database
+      - name: Publish
+        if: github.event_name != 'pull_request'
+        working-directory: database
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Rebuild the database"
+          git push
