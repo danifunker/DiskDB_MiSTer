@@ -230,6 +230,11 @@
       }
     },
     {
+      "folder": "MACIISI",
+      "name": "Apple Macintosh IIsi",
+      "repo": "https://github.com/MiSTer-devel/MacSE30_MiSTer"
+    },
+    {
       "folder": "MACPLUS",
       "name": "Apple Macintosh Plus",
       "repo": "https://github.com/MiSTer-devel/MacPlus_MiSTer",
