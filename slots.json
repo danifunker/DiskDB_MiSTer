@@ -7576,6 +7576,144 @@
       }
     ]
   },
+  "MACIISI": {
+    "release": "MacIIsi_20261228.rbf",
+    "commit": "72de5e37987f962042ea9dcc5d01f9cdc2d71a7d",
+    "source": "MacIIci.sv",
+    "rbf": "MacIIsi",
+    "core_name": "MACIISI",
+    "slots": {
+      "cdrom": {
+        "index": 4,
+        "kind": "cdrom",
+        "ext": [
+          "iso",
+          "to*"
+        ],
+        "remembered": true
+      },
+      "disk0": {
+        "index": 2,
+        "kind": "hdd",
+        "ext": [
+          "img",
+          "vhd",
+          "hda"
+        ],
+        "remembered": true
+      },
+      "disk1": {
+        "index": 3,
+        "kind": "hdd",
+        "ext": [
+          "img",
+          "vhd",
+          "hda"
+        ],
+        "remembered": true
+      },
+      "floppy0": {
+        "index": 0,
+        "kind": "floppy",
+        "ext": [
+          "dsk",
+          "im*",
+          "dc*",
+          "mo*"
+        ],
+        "remembered": false
+      },
+      "nvram": {
+        "index": 5,
+        "kind": "nvram",
+        "ext": [
+          "nvr"
+        ],
+        "remembered": true
+      }
+    },
+    "options": [
+      {
+        "name": "Speed",
+        "values": [
+          "Standard",
+          "Fast"
+        ]
+      },
+      {
+        "name": "Memory",
+        "values": [
+          "2 MB",
+          "5 MB"
+        ]
+      },
+      {
+        "name": "Memory",
+        "values": [
+          "2 MB",
+          "5 MB",
+          "17 MB"
+        ]
+      },
+      {
+        "name": "FPU",
+        "values": [
+          "68882",
+          "None"
+        ]
+      },
+      {
+        "name": "Monitor",
+        "values": [
+          "640x480 RGB",
+          "Portrait 640x870",
+          "512x384 RGB"
+        ]
+      },
+      {
+        "name": "Portrait rotated",
+        "values": [
+          "No",
+          "Clockwise",
+          "Anticlockwise"
+        ]
+      },
+      {
+        "name": "Aspect ratio",
+        "values": [
+          "Original",
+          "Full Screen",
+          "[ARC1]",
+          "[ARC2]"
+        ]
+      },
+      {
+        "name": "Scale",
+        "values": [
+          "Normal",
+          "V-Integer",
+          "Narrower HV-Integer",
+          "Wider HV-Integer"
+        ]
+      },
+      {
+        "name": "Mouse speed",
+        "values": [
+          "Normal",
+          "/2",
+          "/4",
+          "/8"
+        ]
+      },
+      {
+        "name": "Power switch",
+        "values": [
+          "Normal",
+          "Locked on"
+        ]
+      }
+    ]
+  },
   "MACPLUS": {
     "release": "MacPlus_20260603.rbf",
     "commit": "00781b7a343a73d12c0771eff91b1a1dd841bd54",

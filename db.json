@@ -658,7 +658,58 @@
     {
       "folder": "MACIISI",
       "name": "Apple Macintosh IIsi",
-      "repo": "https://github.com/MiSTer-devel/MacSE30_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/MacSE30_MiSTer",
+      "core_name": "MACIISI",
+      "slots": {
+        "cdrom": {
+          "index": 4,
+          "kind": "cdrom",
+          "ext": [
+            "iso",
+            "to*"
+          ],
+          "remembered": true
+        },
+        "disk0": {
+          "index": 2,
+          "kind": "hdd",
+          "ext": [
+            "img",
+            "vhd",
+            "hda"
+          ],
+          "remembered": true
+        },
+        "disk1": {
+          "index": 3,
+          "kind": "hdd",
+          "ext": [
+            "img",
+            "vhd",
+            "hda"
+          ],
+          "remembered": true
+        },
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk",
+            "im*",
+            "dc*",
+            "mo*"
+          ],
+          "remembered": false
+        },
+        "nvram": {
+          "index": 5,
+          "kind": "nvram",
+          "ext": [
+            "nvr"
+          ],
+          "remembered": true
+        }
+      }
     },
     {
       "folder": "MACPLUS",
