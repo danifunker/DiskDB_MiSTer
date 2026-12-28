@@ -7,7 +7,7 @@ The list of disks that [DiskFetch](https://github.com/danifunker/DiskFetch_MiSTe
 | `packages/` | One file per download |
 | `groups.yaml` | Cores that can use the same disks |
 | `overlays/` | What a core's own menu can't tell: default NVRAM, and which release to use |
-| `cores.json` | Computer cores from the MiSTer wiki |
+| `cores.json` | Computer cores named on the MiSTer wiki; those not officially released yet are left out of `db.json` |
 | `slots.json` | Each core's disk slots and options, read from the source of its newest release |
 | `mgl/` | A launcher for each hard disk on each core |
 | `db.json` | Built from the above; what the MiSTer reads |
@@ -73,6 +73,8 @@ options:
 An option or value the released core doesn't have is refused. Package ids become the setup's name in Main, so keep them short.
 
 ### Cores
+
+Only cores in MiSTer's official distribution are offered. You can add disks and overlays for one that is still waiting: they appear the night after it's released.
 
 Slots are read from the core itself, so a new core usually needs nothing. Add a file to `overlays/` for:
 
