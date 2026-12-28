@@ -1,0 +1,5 @@
+<mistergamedescription>
+	<rbf>_Computer/DECAlphaStation200</rbf>
+	<setname same_dir="1">alpha-win2k-rc2</setname>
+	<option name="Console" value="ARC" default="1"/>
+</mistergamedescription>

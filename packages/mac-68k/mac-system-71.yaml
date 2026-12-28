@@ -3,6 +3,8 @@ title: "Macintosh System 7.1"
 description: "Basic 20 MB Macintosh hard disk with System 7.1."
 groups: [mac-68k]
 item: mister-mac-images
+options:
+  MacLC: { Memory: 10 MB }
 resize:
   partition: 3
   sizes: [100M, 500M]

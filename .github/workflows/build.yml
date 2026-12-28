@@ -1,11 +1,12 @@
 name: Build the database
-# Checks pull requests, rebuilds db.json after a change, and reads the MiSTer wiki weekly.
+# Checks pull requests, and rebuilds the list after a change. Every night it also reads the MiSTer
+# wiki and the menus of newly released cores, so launchers keep up with them.
 on:
   push:
     branches: [main]
   pull_request:
   schedule:
-    - cron: "17 6 * * 1"
+    - cron: "17 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -29,13 +30,18 @@ jobs:
       - name: Read the wiki
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: cargo run --locked --manifest-path app/Cargo.toml -p diskfetch-build -- cores database
+      - name: Read the menus of new core releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: cargo run --locked --manifest-path app/Cargo.toml -p diskfetch-build -- slots database
       - run: cargo run --locked --manifest-path app/Cargo.toml -p diskfetch-build -- db database
       - name: Publish
         if: github.event_name != 'pull_request'
         working-directory: database
         run: |
-          git diff --quiet && exit 0
+          git add -A
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Rebuild the database"
+          git commit -m "Rebuild the database"
           git push

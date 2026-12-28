@@ -3,6 +3,8 @@ title: "Windows NT 4.0 Terminal Server (Alpha)"
 description: "Windows NT 4.0 Terminal Server for Alpha with its NVRAM file."
 cores: [DecAlphaStation200]
 item: mister-decalpha
+options:
+  DecAlphaStation200: { Console: ARC }
 files:
   - path: "Windows/NT4TSE_2GB.zip"
     extract:

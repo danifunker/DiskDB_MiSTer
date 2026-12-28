@@ -3,6 +3,8 @@ title: "Windows 2000 (Alpha)"
 description: "Windows 2000 for Alpha with its NVRAM file."
 cores: [DecAlphaStation200]
 item: mister-decalpha
+options:
+  DecAlphaStation200: { Console: ARC }
 files:
   - path: "Windows/Alpha_Win2k_4GB.zip"
     extract:

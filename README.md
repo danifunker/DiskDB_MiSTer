@@ -6,9 +6,13 @@ The list of disks that [DiskFetch](https://github.com/danifunker/DiskFetch_MiSTe
 |---|---|
 | `packages/` | One file per download |
 | `groups.yaml` | Cores that can use the same disks |
-| `overlays/` | Each core's slots and default NVRAM |
-| `cores.json` | Computer cores from the MiSTer wiki, refreshed weekly |
+| `overlays/` | What a core's own menu can't tell: default NVRAM, and which release to use |
+| `cores.json` | Computer cores from the MiSTer wiki |
+| `slots.json` | Each core's disk slots and options, read from the source of its newest release |
+| `mgl/` | A launcher for each hard disk on each core |
 | `db.json` | Built from the above; what the MiSTer reads |
+
+`cores.json`, `slots.json`, `mgl/` and `db.json` are made by a job that runs every night and after each change. Don't edit them by hand.
 
 ## Adding a download
 
@@ -57,9 +61,29 @@ An NVRAM file belongs to a machine, not to a disk, so:
 - `nvram_sizes` in the overlay lists the sizes a core takes, the best first. Others are refused, and older ones reported.
 - `needs_nvram: true` is for machines that don't start an installed system without it.
 
+### Launchers
+
+Each hard disk gets an MGL file for each of its cores, and DiskFetch installs it with the disk. It starts the core with the disk's own settings, which begin as the core's defaults. To begin with others, name them as the core's menu shows them:
+
+```yaml
+options:
+  MacLC: { Memory: 10 MB }
+```
+
+An option or value the released core doesn't have is refused. Package ids become the setup's name in Main, so keep them short.
+
 ### Cores
 
-If the core has no file in `overlays/` yet, add one with the slots from its `CONF_STR`. `remembered: true` is for slots that start with `SC`.
+Slots are read from the core itself, so a new core usually needs nothing. Add a file to `overlays/` for:
+
+- `default_nvram`, `nvram_sizes` and `needs_nvram`, as above
+- `rbf`, when a core is released in several versions, such as `SunSparcStation20_55mhz`
+- `slots`, to correct one that was read wrongly or listed as `unclear` in `slots.json`:
+
+  ```yaml
+  slots:
+    disk0: { index: 0, kind: hdd, ext: [vhd], remembered: true }
+  ```
 
 ## License
 

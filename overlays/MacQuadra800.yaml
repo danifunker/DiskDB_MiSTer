@@ -1,9 +1,3 @@
 folder: MacQuadra800
-core_name: MacQuadra800
-slots:
-  disk0: { index: 0, kind: hdd, ext: [hda, vhd], remembered: true }
-  disk1: { index: 1, kind: hdd, ext: [hda, vhd], remembered: true }
-  cdrom: { index: 4, kind: cdrom, ext: [iso, toast, cue, bin, chd], remembered: true }
-  nvram: { index: 2, kind: nvram, ext: [nvr], remembered: true }
 default_nvram: https://raw.githubusercontent.com/MiSTer-devel/MacQuadra800_MiSTer/master/releases/MacQuadra800.nvr
 nvram_sizes: [512]

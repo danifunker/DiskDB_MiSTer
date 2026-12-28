@@ -4,52 +4,220 @@
     {
       "folder": "3B1",
       "name": "3B1 (Unix PC)",
-      "repo": "https://github.com/MiSTer-devel/3B1"
+      "repo": "https://github.com/MiSTer-devel/3B1",
+      "core_name": "3B1",
+      "slots": {
+        "disk0": {
+          "index": 0,
+          "kind": "hdd",
+          "ext": [
+            "vhd"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "img"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "ARCHIE",
       "name": "Acorn Archimedes",
-      "repo": "https://github.com/MiSTer-devel/Archie_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Archie_MiSTer",
+      "core_name": "ARCHIE"
     },
     {
       "folder": "AcornAtom",
       "name": "Acorn Atom",
-      "repo": "https://github.com/MiSTer-devel/AcornAtom_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/AcornAtom_MiSTer",
+      "core_name": "AcornAtom",
+      "slots": {
+        "disk0": {
+          "index": 0,
+          "kind": "hdd",
+          "ext": [
+            "vhd"
+          ],
+          "remembered": true
+        }
+      }
     },
     {
       "folder": "AcornElectron",
       "name": "Acorn Electron",
-      "repo": "https://github.com/MiSTer-devel/AcornElectron_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/AcornElectron_MiSTer",
+      "core_name": "AcornElectron",
+      "slots": {
+        "disk0": {
+          "index": 0,
+          "kind": "hdd",
+          "ext": [
+            "vhd"
+          ],
+          "remembered": true
+        },
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "adf",
+            "adm",
+            "adl",
+            "ssd",
+            "dsd"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "adf",
+            "adm",
+            "adl",
+            "ssd",
+            "dsd"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "AliceMC10",
       "name": "Alice MC10",
-      "repo": "https://github.com/MiSTer-devel/AliceMC10_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/AliceMC10_MiSTer",
+      "core_name": "AliceMC10"
     },
     {
       "folder": "Altair8800",
       "name": "Altair 8800",
-      "repo": "https://github.com/MiSTer-devel/Altair8800_Mister"
+      "repo": "https://github.com/MiSTer-devel/Altair8800_Mister",
+      "core_name": "Altair8800"
     },
     {
       "folder": "Amstrad",
       "name": "Amstrad CPC 6128",
-      "repo": "https://github.com/MiSTer-devel/Amstrad_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Amstrad_MiSTer",
+      "core_name": "Amstrad",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Amstrad PCW",
       "name": "Amstrad PCW",
-      "repo": "https://github.com/MiSTer-devel/Amstrad-PCW_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Amstrad-PCW_MiSTer",
+      "core_name": "Amstrad PCW",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "AO486",
       "name": "ao486 (PC 486)",
-      "repo": "https://github.com/MiSTer-devel/ao486_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/ao486_MiSTer",
+      "core_name": "AO486",
+      "slots": {
+        "disk0": {
+          "index": 2,
+          "kind": "hdd",
+          "ext": [
+            "vhd"
+          ],
+          "remembered": false
+        },
+        "disk1": {
+          "index": 3,
+          "kind": "hdd",
+          "ext": [
+            "vhd"
+          ],
+          "remembered": false
+        },
+        "disk2": {
+          "index": 4,
+          "kind": "hdd",
+          "ext": [
+            "vhd",
+            "iso",
+            "cue",
+            "chd"
+          ],
+          "remembered": false
+        },
+        "disk3": {
+          "index": 5,
+          "kind": "hdd",
+          "ext": [
+            "vhd",
+            "iso",
+            "cue",
+            "chd"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "img",
+            "ima",
+            "vfd"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "img",
+            "ima",
+            "vfd"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "APOGEE",
       "name": "Apogee",
-      "repo": "https://github.com/MiSTer-devel/Apogee_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Apogee_MiSTer",
+      "core_name": "APOGEE"
     },
     {
       "folder": "APPLE-I",
@@ -59,22 +227,291 @@
     {
       "folder": "Apple-II",
       "name": "Apple II+/IIe",
-      "repo": "https://github.com/MiSTer-devel/Apple-II_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Apple-II_MiSTer",
+      "core_name": "Apple-II",
+      "slots": {
+        "disk0": {
+          "index": 1,
+          "kind": "hdd",
+          "ext": [
+            "hdv"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "nib",
+            "dsk",
+            "do",
+            "po",
+            "woz"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "nib",
+            "dsk",
+            "do",
+            "po",
+            "woz"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Apple-IIgs",
       "name": "Apple IIgs",
-      "repo": "https://github.com/MiSTer-devel/Apple-IIgs_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Apple-IIgs_MiSTer",
+      "core_name": "Apple-IIgs",
+      "slots": {
+        "disk0": {
+          "index": 0,
+          "kind": "hdd",
+          "ext": [
+            "hdv",
+            "po",
+            "2mg",
+            "iso",
+            "img"
+          ],
+          "remembered": false
+        },
+        "disk1": {
+          "index": 1,
+          "kind": "hdd",
+          "ext": [
+            "hdv",
+            "po",
+            "2mg",
+            "iso",
+            "img"
+          ],
+          "remembered": false
+        },
+        "disk2": {
+          "index": 7,
+          "kind": "hdd",
+          "ext": [
+            "hdv",
+            "po",
+            "2mg",
+            "iso",
+            "img"
+          ],
+          "remembered": false
+        },
+        "disk3": {
+          "index": 8,
+          "kind": "hdd",
+          "ext": [
+            "hdv",
+            "po",
+            "2mg",
+            "iso",
+            "img"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "woz",
+            "po",
+            "2mg",
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 3,
+          "kind": "floppy",
+          "ext": [
+            "woz",
+            "dsk",
+            "do",
+            "po",
+            "nib",
+            "2mg"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 5,
+          "kind": "floppy",
+          "ext": [
+            "woz",
+            "po",
+            "2mg",
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy3": {
+          "index": 6,
+          "kind": "floppy",
+          "ext": [
+            "woz",
+            "dsk",
+            "do",
+            "po",
+            "nib",
+            "2mg"
+          ],
+          "remembered": false
+        },
+        "nvram": {
+          "index": 4,
+          "kind": "nvram",
+          "ext": [
+            "ram"
+          ],
+          "remembered": true
+        }
+      }
     },
     {
       "folder": "Apple-III",
       "name": "Apple III",
-      "repo": "https://github.com/MiSTer-devel/Apple-III_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Apple-III_MiSTer",
+      "core_name": "Apple-III",
+      "slots": {
+        "disk0": {
+          "index": 4,
+          "kind": "hdd",
+          "ext": [
+            "po",
+            "hdv",
+            "2mg"
+          ],
+          "remembered": false
+        },
+        "disk1": {
+          "index": 5,
+          "kind": "hdd",
+          "ext": [
+            "po",
+            "hdv",
+            "2mg"
+          ],
+          "remembered": false
+        },
+        "disk2": {
+          "index": 6,
+          "kind": "hdd",
+          "ext": [
+            "po",
+            "hdv",
+            "2mg"
+          ],
+          "remembered": false
+        },
+        "disk3": {
+          "index": 7,
+          "kind": "hdd",
+          "ext": [
+            "po",
+            "hdv",
+            "2mg"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "woz",
+            "dsk",
+            "do",
+            "po",
+            "nib",
+            "2mg"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "woz",
+            "dsk",
+            "do",
+            "po",
+            "nib",
+            "2mg"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "woz",
+            "dsk",
+            "do",
+            "po",
+            "nib",
+            "2mg"
+          ],
+          "remembered": false
+        },
+        "floppy3": {
+          "index": 3,
+          "kind": "floppy",
+          "ext": [
+            "woz",
+            "dsk",
+            "do",
+            "po",
+            "nib",
+            "2mg"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Apple-Lisa",
       "name": "Apple Lisa",
-      "repo": "https://github.com/MiSTer-devel/Apple-Lisa_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Apple-Lisa_MiSTer",
+      "core_name": "Apple-Lisa",
+      "slots": {
+        "disk0": {
+          "index": 0,
+          "kind": "hdd",
+          "ext": [
+            "im*",
+            "vhd"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dc*",
+            "im*",
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dc*",
+            "im*",
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "MACIICI",
@@ -87,7 +524,7 @@
           "kind": "cdrom",
           "ext": [
             "iso",
-            "toast"
+            "to*"
           ],
           "remembered": true
         },
@@ -116,9 +553,9 @@
           "kind": "floppy",
           "ext": [
             "dsk",
-            "img",
-            "dc42",
-            "moof"
+            "im*",
+            "dc*",
+            "mo*"
           ],
           "remembered": false
         },
@@ -158,7 +595,7 @@
           "kind": "cdrom",
           "ext": [
             "iso",
-            "toast"
+            "to*"
           ],
           "remembered": true
         },
@@ -187,20 +624,9 @@
           "kind": "floppy",
           "ext": [
             "dsk",
-            "img",
-            "dc42",
-            "moof"
-          ],
-          "remembered": false
-        },
-        "floppy1": {
-          "index": 1,
-          "kind": "floppy",
-          "ext": [
-            "dsk",
-            "img",
-            "dc42",
-            "moof"
+            "im*",
+            "dc*",
+            "mo*"
           ],
           "remembered": false
         },
@@ -240,25 +666,12 @@
       "repo": "https://github.com/MiSTer-devel/MacPlus_MiSTer",
       "core_name": "MACPLUS",
       "slots": {
-        "cdrom": {
-          "index": 4,
-          "kind": "cdrom",
-          "ext": [
-            "iso",
-            "toast",
-            "cue",
-            "bin",
-            "chd"
-          ],
-          "remembered": true
-        },
         "disk0": {
           "index": 0,
           "kind": "hdd",
           "ext": [
             "img",
-            "vhd",
-            "hda"
+            "vhd"
           ],
           "remembered": true
         },
@@ -267,56 +680,10 @@
           "kind": "hdd",
           "ext": [
             "img",
-            "vhd",
-            "hda"
-          ],
-          "remembered": true
-        },
-        "floppy0": {
-          "index": 2,
-          "kind": "floppy",
-          "ext": [
-            "dsk",
-            "img",
-            "dc42",
-            "moof"
-          ],
-          "remembered": false
-        },
-        "floppy1": {
-          "index": 3,
-          "kind": "floppy",
-          "ext": [
-            "dsk",
-            "img",
-            "dc42",
-            "moof"
-          ],
-          "remembered": false
-        },
-        "nvram": {
-          "index": 6,
-          "kind": "nvram",
-          "ext": [
-            "nvr"
+            "vhd"
           ],
           "remembered": true
         }
-      },
-      "default_nvram": {
-        "urls": [
-          "https://raw.githubusercontent.com/MiSTer-devel/MacPlus_MiSTer/master/releases/MacPlus.nvr"
-        ],
-        "size": 512,
-        "sha1": "88ed9c1b8a8dcab6a18368f6889523dfa5b2468c",
-        "zip": false,
-        "files": [
-          {
-            "name": "MacPlus.nvr",
-            "size": 512,
-            "slot": "nvram"
-          }
-        ]
       }
     },
     {
@@ -330,7 +697,7 @@
           "kind": "cdrom",
           "ext": [
             "iso",
-            "toast",
+            "to*",
             "cue",
             "bin",
             "chd"
@@ -402,7 +769,7 @@
           "kind": "cdrom",
           "ext": [
             "iso",
-            "toast"
+            "to*"
           ],
           "remembered": true
         },
@@ -431,20 +798,9 @@
           "kind": "floppy",
           "ext": [
             "dsk",
-            "img",
-            "dc42",
-            "moof"
-          ],
-          "remembered": false
-        },
-        "floppy1": {
-          "index": 1,
-          "kind": "floppy",
-          "ext": [
-            "dsk",
-            "img",
-            "dc42",
-            "moof"
+            "im*",
+            "dc*",
+            "mo*"
           ],
           "remembered": false
         },
@@ -484,7 +840,7 @@
           "kind": "cdrom",
           "ext": [
             "iso",
-            "toast",
+            "to*",
             "cue",
             "bin",
             "chd"
@@ -545,7 +901,7 @@
           "kind": "cdrom",
           "ext": [
             "iso",
-            "toast",
+            "to*",
             "cue",
             "bin",
             "chd"
@@ -593,107 +949,474 @@
     {
       "folder": "ATARI800",
       "name": "Atari 800XL",
-      "repo": "https://github.com/MiSTer-devel/Atari800_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Atari800_MiSTer",
+      "core_name": "ATARI800",
+      "slots": {
+        "disk0": {
+          "index": 4,
+          "kind": "hdd",
+          "ext": [
+            "img"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 7,
+          "kind": "tape",
+          "ext": [
+            "cas"
+          ],
+          "remembered": false
+        },
+        "tape1": {
+          "index": 8,
+          "kind": "tape",
+          "ext": [
+            "cas"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "AtariST",
       "name": "Atari ST/STe",
-      "repo": "https://github.com/MiSTer-devel/AtariST_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/AtariST_MiSTer",
+      "core_name": "AtariST"
     },
     {
       "folder": "RX78",
       "name": "Bandai RX-78",
-      "repo": "https://github.com/MiSTer-devel/RX-78_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/RX-78_MiSTer",
+      "core_name": "RX78"
     },
     {
       "folder": "BBCMicro",
       "name": "BBC Micro B, Master",
-      "repo": "https://github.com/MiSTer-devel/BBCMicro_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/BBCMicro_MiSTer",
+      "core_name": "BBCMicro"
     },
     {
       "folder": "Lynx48",
       "name": "Camputers Lynx 48k, 96k",
-      "repo": "https://github.com/MiSTer-devel/Lynx48_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Lynx48_MiSTer",
+      "core_name": "Lynx48"
     },
     {
       "folder": "Casio_PV-2000",
       "name": "Casio PV-2000",
-      "repo": "https://github.com/MiSTer-devel/Casio_PV-2000_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Casio_PV-2000_MiSTer",
+      "core_name": "Casio_PV-2000"
     },
     {
       "folder": "Adam",
       "name": "Coleco Adam",
-      "repo": "https://github.com/MiSTer-devel/ColecoAdam_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/ColecoAdam_MiSTer",
+      "core_name": "Adam",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy3": {
+          "index": 3,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 4,
+          "kind": "tape",
+          "ext": [
+            "ddp"
+          ],
+          "remembered": false
+        },
+        "tape1": {
+          "index": 5,
+          "kind": "tape",
+          "ext": [
+            "ddp"
+          ],
+          "remembered": false
+        },
+        "tape2": {
+          "index": 6,
+          "kind": "tape",
+          "ext": [
+            "ddp"
+          ],
+          "remembered": false
+        },
+        "tape3": {
+          "index": 7,
+          "kind": "tape",
+          "ext": [
+            "ddp"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "CoCo2",
       "name": "Color Computer 2, Dragon 32",
-      "repo": "https://github.com/MiSTer-devel/CoCo2_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/CoCo2_MiSTer",
+      "core_name": "CoCo2",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy3": {
+          "index": 3,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 4,
+          "kind": "tape",
+          "ext": [
+            "cas"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "COCO3",
       "name": "Color Computer 3",
-      "repo": "https://github.com/MiSTer-devel/CoCo3_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/CoCo3_MiSTer",
+      "core_name": "COCO3",
+      "slots": {
+        "floppy0": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 3,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 4,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy3": {
+          "index": 5,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 6,
+          "kind": "tape",
+          "ext": [
+            "cas"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "eg2000",
       "name": "Colour Genie EG2000",
-      "repo": "https://github.com/MiSTer-devel/EG2000_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/EG2000_MiSTer",
+      "core_name": "eg2000"
     },
     {
       "folder": "C16",
       "name": "Commodore 16, Plus/4",
-      "repo": "https://github.com/MiSTer-devel/C16_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/C16_MiSTer",
+      "core_name": "C16",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d64",
+            "g64"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d64",
+            "g64"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "C64",
       "name": "Commodore 64, Ultimax",
-      "repo": "https://github.com/MiSTer-devel/C64_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/C64_MiSTer",
+      "core_name": "C64",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d64",
+            "g64",
+            "t64",
+            "d81"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d64",
+            "g64",
+            "t64",
+            "d81"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "C128",
       "name": "Commodore 128",
-      "repo": "https://github.com/MiSTer-devel/C128_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/C128_MiSTer",
+      "core_name": "C128",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d64",
+            "g64",
+            "d71",
+            "g71",
+            "d81",
+            "t64"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d64",
+            "g64",
+            "d71",
+            "g71",
+            "d81",
+            "t64"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Amiga",
       "name": "Commodore Amiga",
-      "repo": "https://github.com/MiSTer-devel/Minimig-AGA_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Minimig-AGA_MiSTer",
+      "core_name": "Minimig"
     },
     {
       "folder": "CBM-II",
       "name": "Commodore CBM-II",
-      "repo": "https://github.com/MiSTer-devel/CBM-II_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/CBM-II_MiSTer",
+      "core_name": "CBM-II",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d64"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d64"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "d64"
+          ],
+          "remembered": false
+        },
+        "floppy3": {
+          "index": 3,
+          "kind": "floppy",
+          "ext": [
+            "d64"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "PET2001",
       "name": "Commodore PET",
-      "repo": "https://github.com/MiSTer-devel/PET2001_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/PET2001_MiSTer",
+      "core_name": "PET2001",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d64"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d64"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "d64"
+          ],
+          "remembered": false
+        },
+        "floppy3": {
+          "index": 3,
+          "kind": "floppy",
+          "ext": [
+            "d64"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "VIC20",
       "name": "Commodore VIC-20",
-      "repo": "https://github.com/MiSTer-devel/VIC20_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/VIC20_MiSTer",
+      "core_name": "VIC20",
+      "slots": {
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d64",
+            "g64"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "d64",
+            "g64"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "UK101",
       "name": "Compukit UK101",
-      "repo": "https://github.com/MiSTer-devel/UK101_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/UK101_MiSTer",
+      "core_name": "UK101"
     },
     {
       "folder": "COSMAC-VIP",
       "name": "COSMAC VIP",
-      "repo": "https://github.com/MiSTer-devel/COSMAC-VIP_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/COSMAC-VIP_MiSTer",
+      "core_name": "COSMAC-VIP"
     },
     {
       "folder": "Cray-XMP",
       "name": "Cray XMP",
-      "repo": "https://github.com/MiSTer-devel/Cray-XMP_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Cray-XMP_MiSTer",
+      "core_name": "Cray-XMP",
+      "slots": {
+        "tape0": {
+          "index": 3,
+          "kind": "tape",
+          "ext": [
+            "tap"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "PDP1",
       "name": "DEC PDP-1",
-      "repo": "https://github.com/MiSTer-devel/PDP1_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/PDP1_MiSTer",
+      "core_name": "PDP1"
     },
     {
       "folder": "DecAlphaStation200",
@@ -768,47 +1491,139 @@
     {
       "folder": "EDSAC",
       "name": "EDSAC",
-      "repo": "https://github.com/MiSTer-devel/EDSAC_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/EDSAC_MiSTer",
+      "core_name": "EDSAC"
     },
     {
       "folder": "Enterprise",
       "name": "Elan Enterprise",
-      "repo": "https://github.com/MiSTer-devel/Enterprise_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Enterprise_MiSTer",
+      "core_name": "Enterprise",
+      "slots": {
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "img",
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "BK0011M",
       "name": "Electronika BK0011M",
-      "repo": "https://github.com/MiSTer-devel/BK0011M_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/BK0011M_MiSTer",
+      "core_name": "BK0011M",
+      "slots": {
+        "disk0": {
+          "index": 0,
+          "kind": "hdd",
+          "ext": [
+            "vhd"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "EXL100",
       "name": "Exelvision EXL 100",
-      "repo": "https://github.com/MiSTer-devel/EXL100_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/EXL100_MiSTer",
+      "core_name": "EXL100"
     },
     {
       "folder": "FM-7",
       "name": "FM-7/FM-77AV",
-      "repo": "https://github.com/MiSTer-devel/FM-7_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/FM-7_MiSTer",
+      "core_name": "FM-7",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d77",
+            "d88"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d77",
+            "d88"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Galaksija",
       "name": "Galaksija",
-      "repo": "https://github.com/MiSTer-devel/Galaksija_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Galaksija_MiSTer",
+      "core_name": "Galaksija"
     },
     {
       "folder": "BasicMasterJr",
       "name": "Hitachi Basic Master Jr",
-      "repo": "https://github.com/MiSTer-devel/BasicMasterJr_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/BasicMasterJr_MiSTer",
+      "core_name": "BasicMasterJr"
     },
     {
       "folder": "BasicMasterL3",
       "name": "Hitachi Basic Master Advanced",
-      "repo": "https://github.com/MiSTer-devel/BasicMasterL3_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/BasicMasterL3_MiSTer",
+      "core_name": "BasicMasterL3",
+      "slots": {
+        "disk0": {
+          "index": 0,
+          "kind": "hdd",
+          "ext": [
+            "d88"
+          ],
+          "remembered": true
+        },
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d88"
+          ],
+          "remembered": true
+        },
+        "tape0": {
+          "index": 2,
+          "kind": "tape",
+          "ext": [
+            "l3"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Homelab",
       "name": "Homelab KIT",
-      "repo": "https://github.com/MiSTer-devel/Homelab-MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Homelab-MiSTer",
+      "core_name": "Homelab"
     },
     {
       "folder": "HP9K385",
@@ -893,17 +1708,20 @@
     {
       "folder": "PCXT",
       "name": "IBM PC/XT",
-      "repo": "https://github.com/MiSTer-devel/PCXT_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/PCXT_MiSTer",
+      "core_name": "PCXT"
     },
     {
       "folder": "PCXT-EGA",
       "name": "IBM PC/XT EGA",
-      "repo": "https://github.com/MiSTer-devel/PCXT-EGA_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/PCXT-EGA_MiSTer",
+      "core_name": "PCXT-EGA"
     },
     {
       "folder": "PCAT-286",
       "name": "IBM PC/AT 286",
-      "repo": "https://github.com/MiSTer-devel/PCAT-286_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/PCAT-286_MiSTer",
+      "core_name": "PCAT-286"
     },
     {
       "folder": "IBMRS6K7248",
@@ -980,57 +1798,205 @@
     {
       "folder": "Interact",
       "name": "Interact Home Computer",
-      "repo": "https://github.com/MiSTer-devel/Interact_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Interact_MiSTer",
+      "core_name": "Interact"
     },
     {
       "folder": "IQ151",
       "name": "IQ 151",
-      "repo": "https://github.com/MiSTer-devel/IQ151_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/IQ151_MiSTer",
+      "core_name": "IQ151",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Jupiter",
       "name": "Jupiter Ace",
-      "repo": "https://github.com/MiSTer-devel/Jupiter_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Jupiter_MiSTer",
+      "core_name": "Jupiter"
     },
     {
       "folder": "AQUARIUS",
       "name": "Mattel Aquarius",
-      "repo": "https://github.com/MiSTer-devel/Aquarius_MISTer"
+      "repo": "https://github.com/MiSTer-devel/Aquarius_MISTer",
+      "core_name": "AQUARIUS"
     },
     {
       "folder": "MTX512",
       "name": "Memotech MTX512",
-      "repo": "https://github.com/MiSTer-devel/Memotech_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Memotech_MiSTer",
+      "core_name": "MTX512",
+      "slots": {
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "mfl",
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "mfl",
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 0,
+          "kind": "tape",
+          "ext": [
+            "mtx"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "MSX",
       "name": "MSX",
-      "repo": "https://github.com/MiSTer-devel/MSX_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/MSX_MiSTer",
+      "core_name": "MSX",
+      "slots": {
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "MultiComp",
       "name": "MultiComp",
-      "repo": "https://github.com/MiSTer-devel/MultiComp_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/MultiComp_MiSTer",
+      "core_name": "MultiComp"
     },
     {
       "folder": "JR100",
       "name": "National JR-100",
-      "repo": "https://github.com/MiSTer-devel/JR100_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/JR100_MiSTer",
+      "core_name": "JR100",
+      "slots": {
+        "tape0": {
+          "index": 1,
+          "kind": "tape",
+          "ext": [
+            "cmt"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "PC6001",
       "name": "NEC PC-6001",
-      "repo": "https://github.com/MiSTer-devel/PC-6001_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/PC-6001_MiSTer",
+      "core_name": "PC6001",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d88"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d88"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "PC8001",
       "name": "NEC PC-8001",
-      "repo": "https://github.com/MiSTer-devel/PC-8001_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/PC-8001_MiSTer",
+      "core_name": "PC8001",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d88"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d88"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "PC8801",
       "name": "NEC PC-8801",
-      "repo": "https://github.com/MiSTer-devel/PC88_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/PC88_MiSTer",
+      "core_name": "PC8801",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d88"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d88"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 4,
+          "kind": "tape",
+          "ext": [
+            "cmt",
+            "t88"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "NeXT",
@@ -1088,16 +2054,6 @@
             "od"
           ],
           "remembered": false
-        },
-        "nvram": {
-          "index": 6,
-          "kind": "nvram",
-          "ext": [
-            "nvr",
-            "bin",
-            "ram"
-          ],
-          "remembered": true
         }
       }
     },
@@ -1116,7 +2072,7 @@
             "bin",
             "chd"
           ],
-          "remembered": true
+          "remembered": false
         },
         "disk0": {
           "index": 0,
@@ -1148,109 +2104,498 @@
             "vfd",
             "fd"
           ],
-          "remembered": true
+          "remembered": false
         }
       }
     },
     {
       "folder": "PMD85",
       "name": "PMD 85",
-      "repo": "https://github.com/MiSTer-devel/PMD85_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/PMD85_MiSTer",
+      "core_name": "PMD85"
     },
     {
       "folder": "Ondra_SPO186",
       "name": "Ondra SPO 186",
-      "repo": "https://github.com/MiSTer-devel/OndraSPO186_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/OndraSPO186_MiSTer",
+      "core_name": "Ondra SPO 186"
     },
     {
       "folder": "ORAO",
       "name": "Orao",
-      "repo": "https://github.com/MiSTer-devel/Orao_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Orao_MiSTer",
+      "core_name": "ORAO"
     },
     {
       "folder": "Oric",
       "name": "Oric-1, Oric Atmos",
-      "repo": "https://github.com/MiSTer-devel/Oric_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Oric_MiSTer",
+      "core_name": "Oric",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy3": {
+          "index": 3,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Osborne",
       "name": "Osborne 1",
-      "repo": "https://github.com/MiSTer-devel/Osborne_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Osborne_MiSTer",
+      "core_name": "Osborne",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "img",
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "img",
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "P2000T",
       "name": "Philips P2000T",
-      "repo": "https://github.com/MiSTer-devel/P2000T_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/P2000T_MiSTer",
+      "core_name": "P2000T",
+      "slots": {
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 0,
+          "kind": "tape",
+          "ext": [
+            "cas"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "VG5000",
       "name": "Philips VG5000µ",
-      "repo": "https://github.com/MiSTer-devel/VG5000_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/VG5000_MiSTer",
+      "core_name": "VG5000",
+      "slots": {
+        "tape0": {
+          "index": 0,
+          "kind": "tape",
+          "ext": [
+            "k7"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "SAMCOUPE",
       "name": "SAM Coupé",
-      "repo": "https://github.com/MiSTer-devel/SAM-Coupe_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/SAM-Coupe_MiSTer",
+      "core_name": "SAMCOUPE",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk",
+            "mgt",
+            "img"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk",
+            "mgt",
+            "img"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "SC3000",
       "name": "Sega SC-3000 / SG-1000",
-      "repo": "https://github.com/MiSTer-devel/SC3000_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/SC3000_MiSTer",
+      "core_name": "SC3000",
+      "slots": {
+        "tape0": {
+          "index": 1,
+          "kind": "tape",
+          "ext": [
+            "bit"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "SharpMZ",
       "name": "Sharp MZ",
-      "repo": "https://github.com/MiSTer-devel/SharpMZ_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/SharpMZ_MiSTer",
+      "core_name": "SharpMZ",
+      "slots": {
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk",
+            "d88",
+            "d77"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk",
+            "d88",
+            "d77"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 0,
+          "kind": "tape",
+          "ext": [
+            "mzt",
+            "mzf"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "SharpMZ2500",
       "name": "Sharp MZ 2500",
-      "repo": "https://github.com/MiSTer-devel/SharpMZ2500_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/SharpMZ2500_MiSTer",
+      "core_name": "SharpMZ2500",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d88",
+            "hdm"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d88",
+            "hdm"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "SharpX1",
       "name": "Sharp X1",
-      "repo": "https://github.com/MiSTer-devel/SharpX1_Mister"
+      "repo": "https://github.com/MiSTer-devel/SharpX1_Mister",
+      "core_name": "SharpX1",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d88",
+            "2d"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d88",
+            "2d"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 2,
+          "kind": "tape",
+          "ext": [
+            "tap"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "X68000",
       "name": "Sharp X68000",
-      "repo": "https://github.com/MiSTer-devel/X68000_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/X68000_MiSTer",
+      "core_name": "X68000",
+      "slots": {
+        "disk0": {
+          "index": 2,
+          "kind": "hdd",
+          "ext": [
+            "hdf"
+          ],
+          "remembered": true
+        },
+        "disk1": {
+          "index": 4,
+          "kind": "hdd",
+          "ext": [
+            "hds"
+          ],
+          "remembered": true
+        },
+        "disk2": {
+          "index": 5,
+          "kind": "hdd",
+          "ext": [
+            "hds"
+          ],
+          "remembered": true
+        },
+        "disk3": {
+          "index": 6,
+          "kind": "hdd",
+          "ext": [
+            "hds"
+          ],
+          "remembered": true
+        },
+        "disk4": {
+          "index": 7,
+          "kind": "hdd",
+          "ext": [
+            "hds"
+          ],
+          "remembered": true
+        },
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d88",
+            "xdf",
+            "dim",
+            "hdm"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d88",
+            "xdf",
+            "dim",
+            "hdm"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "SGIIndy",
       "name": "SGI Indy",
-      "repo": "https://github.com/MiSTer-devel/SGIIndy_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/SGIIndy_MiSTer",
+      "core_name": "SGIIndy",
+      "slots": {
+        "cdrom": {
+          "index": 3,
+          "kind": "cdrom",
+          "ext": [
+            "img",
+            "iso",
+            "chd"
+          ],
+          "remembered": true
+        },
+        "disk0": {
+          "index": 1,
+          "kind": "hdd",
+          "ext": [
+            "img",
+            "iso",
+            "chd"
+          ],
+          "remembered": true
+        }
+      }
     },
     {
       "folder": "QL",
       "name": "Sinclair QL",
-      "repo": "https://github.com/MiSTer-devel/QL_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/QL_MiSTer",
+      "core_name": "QL"
     },
     {
       "folder": "SonySMC777",
       "name": "Sony SMC-777",
-      "repo": "https://github.com/MiSTer-devel/SonySMC777_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/SonySMC777_MiSTer",
+      "core_name": "SonySMC777",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d88",
+            "1dd",
+            "d77"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d88",
+            "1dd",
+            "d77"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 2,
+          "kind": "tape",
+          "ext": [
+            "wav"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Sord M5",
       "name": "Sord M5",
-      "repo": "https://github.com/MiSTer-devel/SordM5_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/SordM5_MiSTer",
+      "core_name": "Sord M5"
     },
     {
       "folder": "Neon",
       "name": "Soyuz-Neon PK-11/16",
-      "repo": "https://github.com/MiSTer-devel/Neon_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Neon_MiSTer",
+      "core_name": "Neon",
+      "slots": {
+        "disk0": {
+          "index": 2,
+          "kind": "hdd",
+          "ext": [
+            "img"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "SPMX",
       "name": "Specialist/MX",
-      "repo": "https://github.com/MiSTer-devel/Specialist_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Specialist_MiSTer",
+      "core_name": "SPMX"
     },
     {
       "folder": "SVI328",
       "name": "Spectravideo SV-328",
-      "repo": "https://github.com/MiSTer-devel/SVI328_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/SVI328_MiSTer",
+      "core_name": "SVI328",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 2,
+          "kind": "tape",
+          "ext": [
+            "cas"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Sun-2",
@@ -1293,15 +2638,6 @@
         },
         "disk0": {
           "index": 0,
-          "kind": "hdd",
-          "ext": [
-            "img",
-            "vhd"
-          ],
-          "remembered": true
-        },
-        "disk1": {
-          "index": 1,
           "kind": "hdd",
           "ext": [
             "img",
@@ -1378,97 +2714,426 @@
     {
       "folder": "XL1200",
       "name": "Symbolics XL1200",
-      "repo": "https://github.com/MiSTer-devel/Symbolics-XL1200_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Symbolics-XL1200_MiSTer",
+      "core_name": "XL1200",
+      "slots": {
+        "cdrom": {
+          "index": 2,
+          "kind": "cdrom",
+          "ext": [
+            "iso"
+          ],
+          "remembered": false
+        },
+        "disk0": {
+          "index": 0,
+          "kind": "hdd",
+          "ext": [
+            "dd",
+            "img",
+            "vhd"
+          ],
+          "remembered": false
+        },
+        "disk1": {
+          "index": 1,
+          "kind": "hdd",
+          "ext": [
+            "dd",
+            "img",
+            "vhd"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Tandy1000",
       "name": "Tandy 1000",
-      "repo": "https://github.com/MiSTer-devel/Tandy1000_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Tandy1000_MiSTer",
+      "core_name": "Tandy1000"
     },
     {
       "folder": "PCjr",
       "name": "PCjr",
-      "repo": "https://github.com/MiSTer-devel/PCjr_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/PCjr_MiSTer",
+      "core_name": "PCjr"
     },
     {
       "folder": "TatungEinstein",
       "name": "Tatung Einstein TC-01",
-      "repo": "https://github.com/MiSTer-devel/TatungEinstein_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/TatungEinstein_MiSTer",
+      "core_name": "TatungEinstein",
+      "slots": {
+        "disk0": {
+          "index": 0,
+          "kind": "hdd",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 3,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "TI-99_4A",
       "name": "TI-99/4A",
-      "repo": "https://github.com/MiSTer-devel/TI-99_4A_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/TI-99_4A_MiSTer",
+      "core_name": "TI-99_4A",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "nvram": {
+          "index": 3,
+          "kind": "nvram",
+          "ext": [
+            "dat"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "TK2000",
       "name": "TK2000",
-      "repo": "https://github.com/MiSTer-devel/TK2000_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/TK2000_MiSTer",
+      "core_name": "TK2000",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "nib",
+            "dsk",
+            "do",
+            "po"
+          ],
+          "remembered": true
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "nib",
+            "dsk",
+            "do",
+            "po"
+          ],
+          "remembered": true
+        }
+      }
     },
     {
       "folder": "TomyTutor",
       "name": "Tomy Tutor",
-      "repo": "https://github.com/MiSTer-devel/TomyTutor_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/TomyTutor_MiSTer",
+      "core_name": "TomyTutor",
+      "slots": {
+        "tape0": {
+          "index": 0,
+          "kind": "tape",
+          "ext": [
+            "cas"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Pasopia7",
       "name": "Toshiba Pasopia 7",
-      "repo": "https://github.com/MiSTer-devel/Pasopia7_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Pasopia7_MiSTer",
+      "core_name": "Pasopia7",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "d88"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "d88"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 2,
+          "kind": "tape",
+          "ext": [
+            "cas",
+            "wav"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "TRS-80",
       "name": "TRS-80 Model 1",
-      "repo": "https://github.com/MiSTer-devel/TRS-80_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/TRS-80_MiSTer",
+      "core_name": "TRS-80",
+      "slots": {
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk",
+            "jv1"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk",
+            "jv1"
+          ],
+          "remembered": false
+        },
+        "floppy2": {
+          "index": 3,
+          "kind": "floppy",
+          "ext": [
+            "dsk",
+            "jv1"
+          ],
+          "remembered": false
+        },
+        "floppy3": {
+          "index": 4,
+          "kind": "floppy",
+          "ext": [
+            "dsk",
+            "jv1"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "TSConf",
       "name": "TSConf",
-      "repo": "https://github.com/MiSTer-devel/TSConf_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/TSConf_MiSTer",
+      "core_name": "TSConf"
     },
     {
       "folder": "UKNC",
       "name": "UKNC",
-      "repo": "https://github.com/MiSTer-devel/UKNC_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/UKNC_MiSTer",
+      "core_name": "UKNC",
+      "slots": {
+        "disk0": {
+          "index": 2,
+          "kind": "hdd",
+          "ext": [
+            "vhd"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "VECTOR06",
       "name": "Vector-06C",
-      "repo": "https://github.com/MiSTer-devel/Vector-06C_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Vector-06C_MiSTer",
+      "core_name": "VECTOR06"
     },
     {
       "folder": "VideoBrain",
       "name": "VideoBrain",
-      "repo": "https://github.com/MiSTer-devel/VideoBrain_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/VideoBrain_MiSTer",
+      "core_name": "VideoBrain",
+      "slots": {
+        "tape0": {
+          "index": 0,
+          "kind": "tape",
+          "ext": [
+            "vbt"
+          ],
+          "remembered": false
+        },
+        "tape1": {
+          "index": 1,
+          "kind": "tape",
+          "ext": [
+            "vbt"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "VT52",
       "name": "VT52",
-      "repo": "https://github.com/MiSTer-devel/VT52_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/VT52_MiSTer",
+      "core_name": "VT52"
     },
     {
       "folder": "Laser",
       "name": "VTech Laser 310",
-      "repo": "https://github.com/MiSTer-devel/Laser310_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Laser310_MiSTer",
+      "core_name": "Laser",
+      "slots": {
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy1": {
+          "index": 2,
+          "kind": "floppy",
+          "ext": [
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 0,
+          "kind": "tape",
+          "ext": [
+            "wav",
+            "cas"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "LASER500",
       "name": "VTech Laser 500",
-      "repo": "https://github.com/MiSTer-devel/Laser500_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/Laser500_MiSTer",
+      "core_name": "LASER500",
+      "slots": {
+        "disk0": {
+          "index": 0,
+          "kind": "hdd",
+          "ext": [
+            "nic",
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "floppy0": {
+          "index": 1,
+          "kind": "floppy",
+          "ext": [
+            "nic",
+            "dsk"
+          ],
+          "remembered": false
+        },
+        "tape0": {
+          "index": 2,
+          "kind": "tape",
+          "ext": [
+            "wav",
+            "cas"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "Spectrum",
       "name": "ZX Spectrum",
-      "repo": "https://github.com/MiSTer-devel/ZX-Spectrum_MISTer"
+      "repo": "https://github.com/MiSTer-devel/ZX-Spectrum_MISTer",
+      "core_name": "Spectrum",
+      "slots": {
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "trd",
+            "img",
+            "dsk",
+            "mgt"
+          ],
+          "remembered": false
+        }
+      }
     },
     {
       "folder": "ZXNext",
       "name": "ZX Spectrum Next",
-      "repo": "https://github.com/MiSTer-devel/ZXNext_MISTer"
+      "repo": "https://github.com/MiSTer-devel/ZXNext_MISTer",
+      "core_name": "ZXNext"
     },
     {
       "folder": "ZX81",
       "name": "ZX81",
-      "repo": "https://github.com/MiSTer-devel/ZX81_MiSTer"
+      "repo": "https://github.com/MiSTer-devel/ZX81_MiSTer",
+      "core_name": "ZX81"
     }
   ],
   "packages": [
@@ -1479,6 +3144,9 @@
       "cores": [
         "DecAlphaStation200"
       ],
+      "mgl": {
+        "DecAlphaStation200": "<mistergamedescription>\n\t<rbf>_Computer/DECAlphaStation200</rbf>\n\t<setname same_dir=\"1\">alpha-nt4-tse</setname>\n\t<option name=\"Console\" value=\"ARC\" default=\"1\"/>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1520,6 +3188,9 @@
       "cores": [
         "DecAlphaStation200"
       ],
+      "mgl": {
+        "DecAlphaStation200": "<mistergamedescription>\n\t<rbf>_Computer/DECAlphaStation200</rbf>\n\t<setname same_dir=\"1\">alpha-nt4</setname>\n\t<option name=\"Console\" value=\"ARC\" default=\"1\"/>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1561,6 +3232,9 @@
       "cores": [
         "DecAlphaStation200"
       ],
+      "mgl": {
+        "DecAlphaStation200": "<mistergamedescription>\n\t<rbf>_Computer/DECAlphaStation200</rbf>\n\t<setname same_dir=\"1\">alpha-vms62</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1593,6 +3267,9 @@
       "cores": [
         "DecAlphaStation200"
       ],
+      "mgl": {
+        "DecAlphaStation200": "<mistergamedescription>\n\t<rbf>_Computer/DECAlphaStation200</rbf>\n\t<setname same_dir=\"1\">alpha-vms73</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1625,6 +3302,9 @@
       "cores": [
         "DecAlphaStation200"
       ],
+      "mgl": {
+        "DecAlphaStation200": "<mistergamedescription>\n\t<rbf>_Computer/DECAlphaStation200</rbf>\n\t<setname same_dir=\"1\">alpha-vms84</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1657,6 +3337,9 @@
       "cores": [
         "DecAlphaStation200"
       ],
+      "mgl": {
+        "DecAlphaStation200": "<mistergamedescription>\n\t<rbf>_Computer/DECAlphaStation200</rbf>\n\t<setname same_dir=\"1\">alpha-win2k-rc2</setname>\n\t<option name=\"Console\" value=\"ARC\" default=\"1\"/>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1698,6 +3381,9 @@
       "cores": [
         "DecAlphaStation200"
       ],
+      "mgl": {
+        "DecAlphaStation200": "<mistergamedescription>\n\t<rbf>_Computer/DECAlphaStation200</rbf>\n\t<setname same_dir=\"1\">alpha-win2k</setname>\n\t<option name=\"Console\" value=\"ARC\" default=\"1\"/>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1739,6 +3425,9 @@
       "cores": [
         "HP9K385"
       ],
+      "mgl": {
+        "HP9K385": "<mistergamedescription>\n\t<rbf>_Computer/HP9K385</rbf>\n\t<setname same_dir=\"1\">hp385-netbsd92</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1765,6 +3454,9 @@
       "cores": [
         "HP9K715"
       ],
+      "mgl": {
+        "HP9K715": "<mistergamedescription>\n\t<rbf>_Computer/HP9K715</rbf>\n\t<setname same_dir=\"1\">hp715-hpux1020</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1791,6 +3483,9 @@
       "cores": [
         "HP9K715"
       ],
+      "mgl": {
+        "HP9K715": "<mistergamedescription>\n\t<rbf>_Computer/HP9K715</rbf>\n\t<setname same_dir=\"1\">hp715-hpux1111</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1823,6 +3518,9 @@
       "cores": [
         "IBMRS6K7248"
       ],
+      "mgl": {
+        "IBMRS6K7248": "<mistergamedescription>\n\t<rbf>_Computer/IBMRS6K7248_90MHz</rbf>\n\t<setname same_dir=\"1\">rs6k-aix433</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1849,6 +3547,9 @@
       "cores": [
         "IBMRS6K7248"
       ],
+      "mgl": {
+        "IBMRS6K7248": "<mistergamedescription>\n\t<rbf>_Computer/IBMRS6K7248_90MHz</rbf>\n\t<setname same_dir=\"1\">rs6k-aix51</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1890,6 +3591,9 @@
       "cores": [
         "IBMRS6K7248"
       ],
+      "mgl": {
+        "IBMRS6K7248": "<mistergamedescription>\n\t<rbf>_Computer/IBMRS6K7248_90MHz</rbf>\n\t<setname same_dir=\"1\">rs6k-nt4</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1931,6 +3635,9 @@
       "cores": [
         "IBMRS6K7248"
       ],
+      "mgl": {
+        "IBMRS6K7248": "<mistergamedescription>\n\t<rbf>_Computer/IBMRS6K7248_90MHz</rbf>\n\t<setname same_dir=\"1\">rs6k-os2</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -1972,6 +3679,9 @@
       "cores": [
         "IBMRS6K7248"
       ],
+      "mgl": {
+        "IBMRS6K7248": "<mistergamedescription>\n\t<rbf>_Computer/IBMRS6K7248_90MHz</rbf>\n\t<setname same_dir=\"1\">rs6k-solaris</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -2013,6 +3723,9 @@
       "cores": [
         "Sun-2"
       ],
+      "mgl": {
+        "Sun-2": "<mistergamedescription>\n\t<rbf>_Computer/Sun-2</rbf>\n\t<setname same_dir=\"1\">sun2-sunos40</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -2039,6 +3752,9 @@
       "cores": [
         "Sun-2"
       ],
+      "mgl": {
+        "Sun-2": "<mistergamedescription>\n\t<rbf>_Computer/Sun-2</rbf>\n\t<setname same_dir=\"1\">sun2-sunos403</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -2117,6 +3833,9 @@
       "cores": [
         "Sun-3"
       ],
+      "mgl": {
+        "Sun-3": "<mistergamedescription>\n\t<rbf>_Computer/Sun-3</rbf>\n\t<setname same_dir=\"1\">sun3-sunos411-patched</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -2143,6 +3862,9 @@
       "cores": [
         "Sun-3"
       ],
+      "mgl": {
+        "Sun-3": "<mistergamedescription>\n\t<rbf>_Computer/Sun-3</rbf>\n\t<setname same_dir=\"1\">sun3-sunos411</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -2247,6 +3969,9 @@
       "cores": [
         "SunSparcStation"
       ],
+      "mgl": {
+        "SunSparcStation": "<mistergamedescription>\n\t<rbf>_Computer/SunSparcStation20_55mhz</rbf>\n\t<setname same_dir=\"1\">ss20-netbsd11</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -2273,6 +3998,9 @@
       "cores": [
         "SunSparcStation"
       ],
+      "mgl": {
+        "SunSparcStation": "<mistergamedescription>\n\t<rbf>_Computer/SunSparcStation20_55mhz</rbf>\n\t<setname same_dir=\"1\">ss20-nextstep33</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -2299,6 +4027,9 @@
       "cores": [
         "SunSparcStation"
       ],
+      "mgl": {
+        "SunSparcStation": "<mistergamedescription>\n\t<rbf>_Computer/SunSparcStation20_55mhz</rbf>\n\t<setname same_dir=\"1\">ss20-solaris8</setname>\n</mistergamedescription>\n"
+      },
       "downloads": [
         {
           "urls": [
@@ -2335,6 +4066,13 @@
           104857600,
           524288000
         ]
+      },
+      "mgl": {
+        "MACIICI": "<mistergamedescription>\n\t<rbf>_Computer/MacIIci</rbf>\n\t<setname same_dir=\"1\">mac-system-71-maciici</setname>\n</mistergamedescription>\n",
+        "MACIICX": "<mistergamedescription>\n\t<rbf>_Computer/MacIIcx</rbf>\n\t<setname same_dir=\"1\">mac-system-71-maciicx</setname>\n</mistergamedescription>\n",
+        "MACPLUS": "<mistergamedescription>\n\t<rbf>_Computer/MacPlus</rbf>\n\t<setname same_dir=\"1\">mac-system-71-macplus</setname>\n</mistergamedescription>\n",
+        "MACSE30": "<mistergamedescription>\n\t<rbf>_Computer/MacSE30</rbf>\n\t<setname same_dir=\"1\">mac-system-71-macse30</setname>\n</mistergamedescription>\n",
+        "MacLC": "<mistergamedescription>\n\t<rbf>_Computer/MacLC</rbf>\n\t<setname same_dir=\"1\">mac-system-71-maclc</setname>\n\t<option name=\"Memory\" value=\"10 MB\" default=\"1\"/>\n</mistergamedescription>\n"
       },
       "downloads": [
         {
