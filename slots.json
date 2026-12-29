@@ -7774,7 +7774,7 @@
         ]
       }
     ],
-    "official": false
+    "official": true
   },
   "MACPLUS": {
     "release": "MacPlus_20260603.rbf",
@@ -7965,8 +7965,8 @@
     "official": true
   },
   "MSX": {
-    "release": "MSX_20261212.rbf",
-    "commit": "026270cb47853be4e7c26d28e37f3440763964cd",
+    "release": "MSX_20261228.rbf",
+    "commit": "5c2ea97d166f331fa447d7cb2f136ab4c159e65c",
     "source": "MSX.sv",
     "rbf": "MSX",
     "core_name": "MSX",

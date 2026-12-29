@@ -657,6 +657,77 @@
       }
     },
     {
+      "folder": "MACIISI",
+      "name": "Apple Macintosh IIsi",
+      "repo": "https://github.com/MiSTer-devel/MacSE30_MiSTer",
+      "core_name": "MACIISI",
+      "slots": {
+        "cdrom": {
+          "index": 4,
+          "kind": "cdrom",
+          "ext": [
+            "iso",
+            "to*"
+          ],
+          "remembered": true
+        },
+        "disk0": {
+          "index": 2,
+          "kind": "hdd",
+          "ext": [
+            "img",
+            "vhd",
+            "hda"
+          ],
+          "remembered": true
+        },
+        "disk1": {
+          "index": 3,
+          "kind": "hdd",
+          "ext": [
+            "img",
+            "vhd",
+            "hda"
+          ],
+          "remembered": true
+        },
+        "floppy0": {
+          "index": 0,
+          "kind": "floppy",
+          "ext": [
+            "dsk",
+            "im*",
+            "dc*",
+            "mo*"
+          ],
+          "remembered": false
+        },
+        "nvram": {
+          "index": 5,
+          "kind": "nvram",
+          "ext": [
+            "nvr"
+          ],
+          "remembered": true
+        }
+      },
+      "default_nvram": {
+        "urls": [
+          "https://raw.githubusercontent.com/MiSTer-devel/MacSE30_MiSTer/master/releases/MacIIsi.nvr"
+        ],
+        "size": 512,
+        "sha1": "5c3eb80066420002bc3dcc7ca4ab6efad7ed4ae5",
+        "zip": false,
+        "files": [
+          {
+            "name": "MacIIsi.nvr",
+            "size": 512,
+            "slot": "nvram"
+          }
+        ]
+      }
+    },
+    {
       "folder": "MACPLUS",
       "name": "Apple Macintosh Plus",
       "repo": "https://github.com/MiSTer-devel/MacPlus_MiSTer",
@@ -4054,7 +4125,8 @@
         "MACPLUS",
         "MACSE30",
         "MACIICX",
-        "MACIICI"
+        "MACIICI",
+        "MACIISI"
       ],
       "resize": {
         "partition": 3,
@@ -4066,6 +4138,7 @@
       "mgl": {
         "MACIICI": "<mistergamedescription>\n\t<rbf>_Computer/MacIIci</rbf>\n\t<setname same_dir=\"1\">mac-system-71-maciici</setname>\n</mistergamedescription>\n",
         "MACIICX": "<mistergamedescription>\n\t<rbf>_Computer/MacIIcx</rbf>\n\t<setname same_dir=\"1\">mac-system-71-maciicx</setname>\n</mistergamedescription>\n",
+        "MACIISI": "<mistergamedescription>\n\t<rbf>_Computer/MacIIsi</rbf>\n\t<setname same_dir=\"1\">mac-system-71-maciisi</setname>\n</mistergamedescription>\n",
         "MACPLUS": "<mistergamedescription>\n\t<rbf>_Computer/MacPlus</rbf>\n\t<setname same_dir=\"1\">mac-system-71-macplus</setname>\n</mistergamedescription>\n",
         "MACSE30": "<mistergamedescription>\n\t<rbf>_Computer/MacSE30</rbf>\n\t<setname same_dir=\"1\">mac-system-71-macse30</setname>\n</mistergamedescription>\n",
         "MacLC": "<mistergamedescription>\n\t<rbf>_Computer/MacLC</rbf>\n\t<setname same_dir=\"1\">mac-system-71-maclc</setname>\n\t<option name=\"Memory\" value=\"10 MB\" default=\"1\"/>\n</mistergamedescription>\n"
