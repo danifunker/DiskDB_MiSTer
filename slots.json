@@ -3724,8 +3724,8 @@
     "official": true
   },
   "C128": {
-    "release": "C128_20260830.rbf",
-    "commit": "fcb771831e953646b8a670eab24267d8d5502577",
+    "release": "C128_20261229.rbf",
+    "commit": "1e29327ff57961d43189ecfb8af7b02bdc31849b",
     "source": "c128.sv",
     "rbf": "C128",
     "core_name": "C128",
@@ -3759,6 +3759,15 @@
     },
     "options": [
       {
+        "name": "Mount Write Protected",
+        "values": [
+          "Off",
+          "#8",
+          "#9",
+          "#8 & #9"
+        ]
+      },
+      {
         "name": "Autosave",
         "values": [
           "Off",
@@ -3776,7 +3785,8 @@
         "name": "Video Out",
         "values": [
           "Follow 40/80",
-          "VIC",
+          "Side-by-side",
+          "VIC-II",
           "VDC"
         ]
       },
@@ -4145,10 +4155,11 @@
         ]
       },
       {
-        "name": "Parallel port",
+        "name": "Parallel Cable",
         "values": [
-          "Enabled",
-          "Disabled"
+          "Auto",
+          "On",
+          "Off"
         ]
       },
       {
@@ -4158,6 +4169,26 @@
           "If Mounted",
           "Always",
           "Off"
+        ]
+      },
+      {
+        "name": "GCR Drive RPM",
+        "values": [
+          "300.0",
+          "300.1",
+          "300.5",
+          "301.0",
+          "302.0",
+          "299.0",
+          "299.5",
+          "299.9"
+        ]
+      },
+      {
+        "name": "GCR Drive Wobble",
+        "values": [
+          "Off",
+          "On"
         ]
       },
       {
@@ -4820,8 +4851,8 @@
     "official": true
   },
   "CBM-II": {
-    "release": "CBM-II_20260906.rbf",
-    "commit": "246d8769c685d0211afc2845bfafe3406a4e1033",
+    "release": "CBM-II_20261230.rbf",
+    "commit": "0cc7be74d92d821cda1de8ce985904cdf543445e",
     "source": "CBM-II.sv",
     "rbf": "CBM-II",
     "core_name": "CBM-II",
@@ -4880,8 +4911,10 @@
           "P500",
           "B610",
           "B620",
+          "B630",
           "B710",
           "B720",
+          "B730",
           "Custom"
         ]
       },
@@ -4898,6 +4931,13 @@
         "values": [
           "1 MHz",
           "2 MHz"
+        ]
+      },
+      {
+        "name": "8088 Copro",
+        "values": [
+          "Off",
+          "On"
         ]
       },
       {
@@ -4994,6 +5034,15 @@
         "values": [
           "Early",
           "Later"
+        ]
+      },
+      {
+        "name": "Mono Colour",
+        "values": [
+          "White",
+          "Green",
+          "Amber",
+          "Red"
         ]
       },
       {
