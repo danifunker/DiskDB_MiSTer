@@ -14219,8 +14219,8 @@
     "official": true
   },
   "VideoBrain": {
-    "release": "VideoBrain_20261203.rbf",
-    "commit": "763289450df134322d26c5003f1101a18e5602fd",
+    "release": "VideoBrain_20261206.rbf",
+    "commit": "12bcc694cc79c87bdc3cd1fd3b4e3cf65bfe910f",
     "source": "VideoBrain.sv",
     "rbf": "VideoBrain",
     "core_name": "VideoBrain",
@@ -14311,6 +14311,20 @@
         ]
       },
       {
+        "name": "HW Scroll",
+        "values": [
+          "Off (Original)",
+          "On (Patent)"
+        ]
+      },
+      {
+        "name": "HW Zoom",
+        "values": [
+          "Off (Original)",
+          "On (Patent)"
+        ]
+      },
+      {
         "name": "Aspect Ratio",
         "values": [
           "Original",
@@ -14330,33 +14344,6 @@
         ]
       },
       {
-        "name": "OSD Aborts VBK",
-        "values": [
-          "On",
-          "Off"
-        ]
-      },
-      {
-        "name": "Music Mode",
-        "values": [
-          "Playback",
-          "Record"
-        ]
-      },
-      {
-        "name": "Music Mode",
-        "values": [
-          "Playback"
-        ]
-      },
-      {
-        "name": "Music Repeat",
-        "values": [
-          "Off",
-          "On"
-        ]
-      },
-      {
         "name": "Info Messages",
         "values": [
           "On",
@@ -14365,6 +14352,13 @@
       },
       {
         "name": "Reset on Load",
+        "values": [
+          "On",
+          "Off"
+        ]
+      },
+      {
+        "name": "Esc Soft Reset",
         "values": [
           "On",
           "Off"
@@ -14398,10 +14392,30 @@
         ]
       },
       {
-        "name": "Esc Soft Reset",
+        "name": "OSD Aborts VBK",
         "values": [
           "On",
           "Off"
+        ]
+      },
+      {
+        "name": "Music Mode",
+        "values": [
+          "Playback",
+          "Record"
+        ]
+      },
+      {
+        "name": "Music Mode",
+        "values": [
+          "Playback"
+        ]
+      },
+      {
+        "name": "Music Repeat",
+        "values": [
+          "Off",
+          "On"
         ]
       }
     ],
